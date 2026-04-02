@@ -14,7 +14,7 @@ Example:
 
 html 
 
-// <div class="b_2px_solid_red">Hello</div> 
+`<div class="b_2px_solid_red">Hello</div> `
  
 
 → Creates a red border, 2px thick, solid style. 
