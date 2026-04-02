@@ -4,7 +4,7 @@
 
 |   
 
-| <p class="t_d_underline”>Hello</p> 
+| `<p class="t_d_underline”>Hello</p> `
 
 | 
 
@@ -22,7 +22,7 @@ __ t represent text and d define decoration then add the value class = “t_d_un
 
 |   
 
-| <p class="t_t_uppercase>Hello</p> 
+| `<p class="t_t_uppercase>Hello</p> `
 
 | 
 
@@ -40,7 +40,7 @@ Class = “t_t_uppercase”
 
 |   
 
-| <p class="l_h_10_vw">Hello</p> 
+|` <p class="l_h_10_vw">Hello</p> `
 
 | 
 
@@ -62,7 +62,7 @@ __ class = “l_h_10_vw”
 
 |   
 
-| <p class="l_s_10_vw">Hello</p> 
+| `<p class="l_s_10_vw">Hello</p> `
 
 | 
 
@@ -74,7 +74,7 @@ __ l means letter and s for spacing and 10 is value and vw is css unit class = �
 
 |   
 
-| <p class="w_s_10_vw">Hello</p> 
+| `<p class="w_s_10_vw">Hello</p> `
 
 | 
 
@@ -88,7 +88,7 @@ __w means word and s for spacing and 10 is value and vw is css unit class = “l
 
 |   
 
-| <p class="wh_s_nowrap">Hello</p> 
+|` <p class="wh_s_nowrap">Hello</p>` 
 
 | 
 
