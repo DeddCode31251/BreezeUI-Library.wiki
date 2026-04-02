@@ -6,8 +6,8 @@ Syntax:
 
 css 
 
-border: 2px solid red; 
-border-top: 1px dashed blue; 
+`border: 2px solid red; `
+`border-top: 1px dashed blue; `
  
 
 Example: 
@@ -27,15 +27,15 @@ Syntax:
 
 css 
 
-border-radius: 10px;   /* rounded corners */ 
-border-radius: 50%;    /* perfect circle if width=height */ 
+`border-radius: 10px;   /* rounded corners */ `
+`border-radius: 50%;    /* perfect circle if width=height */ `
  
 
 Example: 
 
 html 
 
-<div class="br_10_px">Hello</div> 
+`<div class="br_10_px">Hello</div> `
  
 
 → Rounds the corners by 10px. 
@@ -48,7 +48,7 @@ Syntax:
 
 css 
 
-box-shadow: 2px 4px 6px gray; 
+`box-shadow: 2px 4px 6px gray;` 
  
 
 2px → horizontal offset 
@@ -63,7 +63,7 @@ Example:
 
 html 
 
-<div class="bs_2px_4px_6px_gray">Hello</div> 
+`<div class="bs_2px_4px_6px_gray">Hello</div> `
  
 
 → Adds a gray shadow offset by 2px right, 4px down, blurred 6px. 
@@ -82,14 +82,14 @@ Syntax:
 
 css 
 
-box-sizing: border-box; 
+`box-sizing: border-box; `
  
 
 Example: 
 
 html 
 
-<div class="bx_sz_border-box">Hello</div> 
+`<div class="bx_sz_border-box">Hello</div> `
  
 
 → Ensures padding and border are included in the element’s total size. 
