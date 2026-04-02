@@ -6,7 +6,7 @@ In the head in your html file add
 
 |   
 
-| <script src="(Link)"></script> 
+| `<script src="(Link)"></script>` 
 
 | 
 
@@ -22,7 +22,7 @@ In the head in your html file add
 
 |   
 
-| <div class="square_5_2_rem"></div> 
+| `<div class="square_5_2_rem"></div>` 
 
 | 
 
@@ -40,7 +40,7 @@ __Else if you choosed circle its other thing
 
 |   
 
-| <div class=" circle_100_100_px "></div> 
+| `<div class=" circle_100_100_px "></div>` 
 
 | 
 
@@ -60,7 +60,7 @@ __after them their css unit and then border radius and he’s css unit
 
 |   
 
-| <div class="square_80_200_px bg_c_red"></div> 
+| `<div class="square_80_200_px bg_c_red"></div>` 
 
 | 
 
@@ -78,7 +78,7 @@ __then the color class = “bg_c_black”
 
 |   
 
-| <p class="c_red">Hello</p> 
+| `<p class="c_red">Hello</p>` 
 
 | 
 
