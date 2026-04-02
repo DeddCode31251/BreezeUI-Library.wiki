@@ -2,7 +2,7 @@
 
 |   
 
-| <p class="o_0.5">Hello</p> 
+| `<p class="o_0.5">Hello</p> `
 
 | 
 
@@ -16,7 +16,7 @@ __add opacity (0 to 1) class=”o_0.5”
 
 |   
 
-| <p class="f_s_2_vw">Hello</p> 
+| `<p class="f_s_2_vw">Hello</p> `
 
 | 
 
@@ -34,7 +34,7 @@ __then add the css unit type class = “f_s_10_vw” (By Default its pixels)
 
 |   
 
-| <p class="f_w_100">Hello</p> 
+| `<p class="f_w_100">Hello</p> `
 
 | 
 
@@ -52,7 +52,7 @@ __ Now add the value of weight by default its 100 class=”f_w_bold”
 
 |   
 
-| <p class="f_st_italic>Hello</p> 
+|` <p class="f_st_italic>Hello</p> `
 
 | 
 
@@ -73,7 +73,7 @@ __now add the style class = “f_st_italic”
 
 |   
 
-| <p class="f_f_monospace">Hello</p> 
+| `<p class="f_f_monospace">Hello</p>` 
 
 | 
 
@@ -91,7 +91,7 @@ Then add the value class =”f-f-monospace”
 
 |   
 
-| <p class="t_a_center">Hello</p> 
+| `<p class="t_a_center">Hello</p>` 
 
 | 
 
