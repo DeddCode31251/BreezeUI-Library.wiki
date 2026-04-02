@@ -1,4 +1,4 @@
-## Opacity 
+## 4. Opacity 
 
 |   
 
@@ -12,7 +12,7 @@ __First Define opacity with o class = “o_”
 
 __add opacity (0 to 1) class=”o_0.5” 
 
-## Font Size 
+## 5. Font Size 
 
 |   
 
@@ -30,7 +30,7 @@ __then add the css unit type class = “f_s_10_vw” (By Default its pixels)
 
  
 
-## Font Weight 
+## 6. Font Weight 
 
 |   
 
@@ -46,7 +46,7 @@ __ Now add the value of weight by default its 100 class=”f_w_bold”
 
  
 
-## Font Style 
+## 7. Font Style 
 
  
 
@@ -67,7 +67,7 @@ __now add the style class = “f_st_italic”
 
  
 
-## Font Family 
+## 8. Font Family 
 
  
 
@@ -85,7 +85,7 @@ Then add the value class =”f-f-monospace”
 
  
 
-## Text Align 
+## 9. Text Align 
 
  
 
