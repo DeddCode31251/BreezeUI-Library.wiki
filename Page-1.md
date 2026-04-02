@@ -16,7 +16,7 @@ In the head in your html file add
 
                                      
 
-## Square && Circles 
+## 1. Square && Circles 
 
  
 
@@ -50,7 +50,7 @@ __ First is circle  then height and then width
 
 __after them their css unit and then border radius and he’s css unit 
 
-## Background Color 
+## 2. Background Color 
 
  
 
@@ -74,7 +74,7 @@ __then the color class = “bg_c_black”
 
  
 
-## Color 
+## 3. Color 
 
 |   
 
