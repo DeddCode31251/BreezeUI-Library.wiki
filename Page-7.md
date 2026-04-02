@@ -193,9 +193,7 @@ Example:
 
 html 
 
-`<div class="flex"> 
-  <div class="as_flex-end">Item</div> 
-</div> `
+`<div class="flex"> <div class="as_flex-end">Item</div> </div> `
  
 
 → That item aligns to the bottom. 
